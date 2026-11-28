@@ -1044,5 +1044,114 @@
         ]
       }
     ]
+  },
+
+    {
+    "title": "Confetti Kids Cookies",
+    "description": "Classic buttery cut-out cookies decorated with lemon icing and colourful sprinkles. A cheerful, kid-friendly Christmas cookie recipe that's perfect for baking and decorating together.",
+    "sourceUrls": "https://www.einfachbacken.de/rezepte/butterplaetzchen-einfach-und-lecker",
+       "imgUrls": "https://i.ibb.co/8gJyn7zj/konfetti.png",
+    "ingredients": [
+      {
+        "name": "Wheat flour (Type 405)",
+        "unit": "g",
+        "id": "flour",
+        "amount": 220
+      },
+      {
+        "name": "Sugar",
+        "unit": "g",
+        "id": "sugar",
+        "amount": 100
+      },
+      {
+        "name": "Vanilla sugar",
+        "unit": "g",
+        "id": "vanilla-sugar",
+        "amount": 8
+      },
+      {
+        "name": "Salt",
+        "unit": "pinch",
+        "id": "salt",
+        "amount": 1
+      },
+      {
+        "name": "Cold butter",
+        "unit": "g",
+        "id": "butter",
+        "amount": 120
+      },
+      {
+        "name": "Egg (size M)",
+        "unit": "egg",
+        "id": "egg",
+        "amount": 1
+      },
+      {
+        "name": "Lemon juice",
+        "unit": "ml",
+        "id": "lemon-juice",
+        "amount": 30
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "powdered-sugar",
+        "amount": 45
+      },
+      {
+        "name": "Colourful sprinkles",
+        "unit": "as needed",
+        "id": "sprinkles"
+      },
+      {
+        "name": "Wheat flour for rolling",
+        "unit": "as needed"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the dough",
+        "text": "Mix the wheat flour, sugar, vanilla sugar and salt in a bowl. Cut the cold butter into small pieces and add it together with the egg. Quickly knead by hand or with the dough hooks of a hand mixer until a smooth dough forms. Flatten the dough, place it in an airtight container and refrigerate for at least 30 minutes.",
+        "ingredientRef": [
+          "flour",
+          "sugar",
+          "vanilla-sugar",
+          "salt",
+          "butter",
+          "egg"
+        ]
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "Line a baking tray with baking paper and preheat the oven to 180°C conventional heat (top and bottom heat), or 160°C fan oven. Lightly flour the work surface. Roll out the dough to approximately 5 mm thick and cut out cookies using your favourite cookie cutters. Place the cookies directly onto the prepared baking tray.",
+        "ingredientRef": [
+          "flour"
+        ]
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Bake the cookies in the preheated oven for approximately 7–10 minutes per tray. Remove them when they are lightly golden around the edges. Allow the cookies to cool completely before decorating.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the icing",
+        "text": "Mix the lemon juice and powdered sugar until a smooth icing forms.",
+        "ingredientRef": [
+          "lemon-juice",
+          "powdered-sugar"
+        ]
+      },
+      {
+        "title": "Decorate with confetti sprinkles",
+        "text": "Spread or drizzle the icing over the cooled cookies using a small spoon. Immediately sprinkle with colourful sprinkles while the icing is still wet. Leave the cookies to dry until the icing has set completely.",
+        "ingredientRef": [
+          "lemon-juice",
+          "powdered-sugar",
+          "sprinkles"
+        ]
+      }
+    ]
   }
 ]
