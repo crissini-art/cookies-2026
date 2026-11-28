@@ -1153,5 +1153,167 @@
         ]
       }
     ]
-  }
+  },
+
+   {
+  "title": "Homemade Samoas (Coconut Caramel Shortbread Bars)",
+  "description": "Buttery shortbread topped with toasted coconut and homemade caramel, finished with dark chocolate. Makes one 30 × 40 cm baking sheet.",
+  "sourceUrls": [
+    "https://serenalissy.com/make-at-home-samoas/#recipe"
+  ],
+      "imgUrls": "https://i.ibb.co/v64VnbhH/Download.png",
+  "ingredients": [
+    {
+      "name": "Butter, softened (shortbread)",
+      "unit": "g",
+      "id": "butter_shortbread",
+      "amount": 340
+    },
+    {
+      "name": "Sugar (shortbread)",
+      "unit": "g",
+      "id": "sugar_shortbread",
+      "amount": 150
+    },
+    {
+      "name": "All-purpose flour",
+      "unit": "g",
+      "id": "flour",
+      "amount": 360
+    },
+    {
+      "name": "Baking powder",
+      "unit": "g",
+      "id": "baking_powder",
+      "amount": 2
+    },
+    {
+      "name": "Salt (shortbread)",
+      "unit": "g",
+      "id": "salt_shortbread",
+      "amount": 4
+    },
+    {
+      "name": "Milk",
+      "unit": "ml",
+      "id": "milk",
+      "amount": 45
+    },
+    {
+      "name": "Vanilla extract",
+      "unit": "ml",
+      "id": "vanilla",
+      "amount": 4
+    },
+    {
+      "name": "Shredded coconut",
+      "unit": "g",
+      "id": "coconut",
+      "amount": 300
+    },
+    {
+      "name": "Sugar (caramel)",
+      "unit": "g",
+      "id": "sugar_caramel",
+      "amount": 350
+    },
+    {
+      "name": "Water",
+      "unit": "ml",
+      "id": "water",
+      "amount": 90
+    },
+    {
+      "name": "Heavy cream",
+      "unit": "g",
+      "id": "cream",
+      "amount": 300
+    },
+    {
+      "name": "Butter (caramel)",
+      "unit": "g",
+      "id": "butter_caramel",
+      "amount": 120
+    },
+    {
+      "name": "Salt (caramel)",
+      "unit": "pinch",
+      "id": "salt_caramel",
+      "amount": 1
+    },
+    {
+      "name": "Dark chocolate",
+      "unit": "g",
+      "id": "dark_chocolate",
+      "amount": 400
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the shortbread dough",
+      "text": "Cream the softened butter and sugar until smooth. Add the flour, baking powder and salt. Mix in the milk and vanilla until a dough forms.",
+      "ingredientRef": [
+        "butter_shortbread",
+        "sugar_shortbread",
+        "flour",
+        "baking_powder",
+        "salt_shortbread",
+        "milk",
+        "vanilla"
+      ]
+    },
+    {
+      "title": "Chill the dough",
+      "text": "Press the dough into a flat disc, wrap it and refrigerate for about 30 minutes.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Bake the shortbread base",
+      "text": "Preheat the oven to 175°C (conventional). Press or roll the dough evenly into a lined 30 × 40 cm baking sheet. Bake for 15–20 minutes, until lightly golden. Let it cool slightly.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Toast the coconut",
+      "text": "Spread the shredded coconut on a baking tray and toast at 175°C, stirring occasionally, until golden. Watch carefully so it does not burn.",
+      "ingredientRef": [
+        "coconut"
+      ]
+    },
+    {
+      "title": "Make the caramel",
+      "text": "Warm the cream separately. Put the caramel sugar and water in a saucepan. Heat without stirring until the syrup turns a deep amber color. Carefully add the warm cream in small portions, stirring continuously. Be careful: the mixture will bubble vigorously. Add the butter and salt, then stir until smooth.",
+      "ingredientRef": [
+        "sugar_caramel",
+        "water",
+        "cream",
+        "butter_caramel",
+        "salt_caramel"
+      ]
+    },
+    {
+      "title": "Finish the coconut caramel",
+      "text": "Cook the caramel, stirring, until it reaches approximately 112–116°C. Remove from the heat and stir in the toasted coconut. Spread the coconut caramel evenly over the shortbread base.",
+      "ingredientRef": [
+        "coconut"
+      ]
+    },
+    {
+      "title": "Set the topping",
+      "text": "Return the tray to the oven for about 5 minutes, just to help the topping settle. Avoid baking it for too long, as the caramel may become too firm. Let the tray cool completely.",
+      "ingredientRef": []
+    },
+    {
+      "title": "Add the chocolate",
+      "text": "Melt the dark chocolate gently. Drizzle or spread it over the cooled coconut caramel. Let the chocolate set.",
+      "ingredientRef": [
+        "dark_chocolate"
+      ]
+    },
+    {
+      "title": "Cut into bars",
+      "text": "Cut into squares or bars with a sharp knife. For cleaner cuts, warm the knife in hot water and wipe it dry between cuts.",
+      "ingredientRef": []
+    }
+  ]
+}
 ]
