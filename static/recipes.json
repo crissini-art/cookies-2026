@@ -1,120 +1,5 @@
 [
   {
-    "title": "Coffee Bean Cookies",
-    "description": "Small coffee-flavored cookies shaped like coffee beans, coated with a delicate layer of dark chocolate.",
-    "sourceUrls": [
-      "https://lecker-macht-suechtig.de/2023/11/19/kaffeebohnen-plaetzchen/"
-    ],
-    "ingredients": [
-      {
-        "name": "Flour",
-        "unit": "g",
-        "id": "flour",
-        "amount": 300
-      },
-      {
-        "name": "Unsweetened cocoa powder",
-        "unit": "g",
-        "id": "cocoa",
-        "amount": 30
-      },
-      {
-        "name": "Powdered sugar",
-        "unit": "g",
-        "id": "powdered_sugar",
-        "amount": 150
-      },
-      {
-        "name": "Butter",
-        "unit": "g",
-        "id": "butter",
-        "amount": 150
-      },
-      {
-        "name": "Egg yolks",
-        "unit": "pieces",
-        "id": "egg_yolks",
-        "amount": 3
-      },
-      {
-        "name": "Instant coffee powder",
-        "unit": "tsp",
-        "id": "instant_coffee",
-        "amount": 2
-      },
-      {
-        "name": "Sugar",
-        "unit": "tbsp",
-        "id": "sugar",
-        "amount": 1
-      },
-      {
-        "name": "Hot water",
-        "unit": "ml",
-        "id": "water",
-        "amount": 40
-      },
-      {
-        "name": "Dark chocolate coating",
-        "unit": "cup",
-        "id": "chocolate_coating",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      {
-        "title": "Mix the dry ingredients",
-        "text": "Mix the flour, cocoa powder and powdered sugar together in a bowl.",
-        "ingredientRef": [
-          "flour",
-          "cocoa",
-          "powdered_sugar"
-        ]
-      },
-      {
-        "title": "Dissolve the coffee and knead the dough",
-        "text": "Dissolve the instant coffee powder and sugar in the hot water. Add the butter, egg yolks and dissolved coffee to the flour mixture. Using the dough hooks of a stand mixer, knead until a smooth dough forms.",
-        "ingredientRef": [
-          "instant_coffee",
-          "sugar",
-          "water",
-          "butter",
-          "egg_yolks",
-          "flour",
-          "cocoa",
-          "powdered_sugar"
-        ]
-      },
-      {
-        "title": "Chill the dough",
-        "text": "Wrap the dough in plastic wrap and refrigerate for 1 hour.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Shape the coffee beans",
-        "text": "Divide the dough into portions of about 7 g each. Roll each portion into a small ball, then shape it into an oval. Press a line down the middle with a toothpick to create the characteristic coffee-bean shape.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Bake the cookies",
-        "text": "Place the coffee beans on a baking sheet lined with parchment paper and bake at 160°C (320°F) convection for about 12 minutes.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Let the cookies cool",
-        "text": "Allow the baked cookies to cool completely on a wire rack.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Coat with chocolate",
-        "text": "Melt the dark chocolate coating. Dip each coffee-bean cookie halfway into the chocolate and let the coating set.",
-        "ingredientRef": [
-          "chocolate_coating"
-        ]
-      }
-    ]
-  },
-  {
     "title": "Gingerbread Cookies",
     "description": "Classic gingerbread cookies made with honey, nuts and aromatic gingerbread spice. Makes approximately 16 servings.",
     "sourceUrls": [
@@ -212,6 +97,204 @@
         "title": "Bake the gingerbread cookies",
         "text": "Preheat the oven to 160°C (320°F) conventional heat. Bake the cookies for about 12–18 minutes, until golden brown.",
         "ingredientRef": []
+      }
+    ]
+  },
+  {
+    "title": "Baumkuchen Bites / Baumkuchen Corners / Baumkuchen Tips",
+    "description": "Moist Baumkuchen bites made from multiple thin layers of batter, brushed with orange juice and coated in dark chocolate. Perfect for a Christmas cookie platter.",
+    "sourceUrls": "https://sallys-blog.de/rezepte/baumkuchen-ecken-konfekt-baumkuchenspitzen",
+    "ingredients": [
+      {
+        "name": "Egg whites",
+        "unit": "pieces",
+        "id": "eiweiss",
+        "amount": 5
+      },
+      {
+        "name": "Salt",
+        "unit": "pinch",
+        "id": "salz",
+        "amount": 1
+      },
+      {
+        "name": "Sugar",
+        "unit": "g",
+        "splits": [
+          {
+            "id": "zucker-eischnee",
+            "amount": 150
+          },
+          {
+            "id": "zucker-buttermasse",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "name": "Butter",
+        "unit": "g",
+        "id": "butter",
+        "amount": 300
+      },
+      {
+        "name": "Vanilla extract",
+        "unit": "tsp",
+        "id": "vanilleextrakt",
+        "amount": 1
+      },
+      {
+        "name": "Eggs",
+        "unit": "pieces",
+        "id": "eier",
+        "amount": 2
+      },
+      {
+        "name": "Egg yolks",
+        "unit": "pieces",
+        "id": "eigelb",
+        "amount": 5
+      },
+      {
+        "name": "Orange juice",
+        "unit": "g",
+        "splits": [
+          {
+            "id": "orangensaft-teig",
+            "amount": 50
+          },
+          {
+            "id": "orangensaft-traenken",
+            "amount": 150
+          }
+        ]
+      },
+      {
+        "name": "Flour",
+        "unit": "g",
+        "id": "mehl",
+        "amount": 175
+      },
+      {
+        "name": "Cornstarch",
+        "unit": "g",
+        "id": "speisestaerke",
+        "amount": 100
+      },
+      {
+        "name": "Baking powder",
+        "unit": "tsp",
+        "id": "backpulver",
+        "amount": 3
+      },
+      {
+        "name": "Dark chocolate couverture",
+        "unit": "g",
+        "id": "zartbitterkuvertuere",
+        "amount": 300
+      },
+      {
+        "name": "Coconut oil",
+        "unit": "g",
+        "id": "kokosfett",
+        "amount": 20
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the oven and baking frame",
+        "text": "Preheat the oven to grill setting 2 or 210 °C (410 °F) conventional heat. Place a 30 x 35 cm baking frame on a baking tray lined with a perforated baking mat.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Whip the egg whites",
+        "text": "Beat the egg whites with the pinch of salt until stiff. Add half of the sugar and continue beating for another 3–4 minutes, until the meringue is glossy and soft.",
+        "ingredientRef": [
+          "eiweiss",
+          "salz",
+          "zucker-eischnee"
+        ]
+      },
+      {
+        "title": "Prepare the butter mixture",
+        "text": "In a separate bowl, cream the softened butter with the remaining sugar and vanilla extract for 3–4 minutes. Gradually add the eggs, egg yolks and orange juice, mixing well.",
+        "ingredientRef": [
+          "butter",
+          "zucker-buttermasse",
+          "vanilleextrakt",
+          "eier",
+          "eigelb",
+          "orangensaft-teig"
+        ]
+      },
+      {
+        "title": "Finish the batter",
+        "text": "Mix the flour with the cornstarch and baking powder, then briefly stir it into the butter mixture. Carefully fold in the whipped egg whites, keeping as much air in the batter as possible.",
+        "ingredientRef": [
+          "mehl",
+          "speisestaerke",
+          "backpulver",
+          "eiweiss",
+          "salz",
+          "zucker-eischnee",
+          "butter",
+          "zucker-buttermasse",
+          "vanilleextrakt",
+          "eier",
+          "eigelb",
+          "orangensaft-teig"
+        ]
+      },
+      {
+        "title": "Bake the Baumkuchen layer by layer",
+        "text": "Spread about 2–3 tablespoons of batter evenly into the baking frame. Bake on the upper rack for 2–3 minutes, until the layer is lightly browned. Spread another 2–3 tablespoons of batter over the baked layer and bake again. Repeat until all the batter has been used.",
+        "ingredientRef": [
+          "mehl",
+          "speisestaerke",
+          "backpulver",
+          "eiweiss",
+          "salz",
+          "zucker-eischnee",
+          "butter",
+          "zucker-buttermasse",
+          "vanilleextrakt",
+          "eier",
+          "eigelb",
+          "orangensaft-teig"
+        ]
+      },
+      {
+        "title": "Let the Baumkuchen cool",
+        "text": "Remove the Baumkuchen from the oven and allow it to cool completely.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Brush with orange juice",
+        "text": "Brush the cooled Baumkuchen with the orange juice on both sides.",
+        "ingredientRef": [
+          "orangensaft-traenken"
+        ]
+      },
+      {
+        "title": "Melt and temper the chocolate",
+        "text": "Chop the dark chocolate couverture. Melt two-thirds of it over a hot, but no longer boiling, water bath. Remove the bowl from the water bath and stir in the remaining chocolate and the coconut oil. Allow the chocolate to cool to approximately 30 °C (86 °F).",
+        "ingredientRef": [
+          "zartbitterkuvertuere",
+          "kokosfett"
+        ]
+      },
+      {
+        "title": "Cut the Baumkuchen",
+        "text": "Remove the cake from the baking frame and cut it into squares of approximately 5 x 5 cm. Cut each square diagonally in half to create triangles.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Coat the Baumkuchen bites",
+        "text": "Dip or coat the Baumkuchen triangles in the tempered chocolate and place them on a reusable baking sheet liner. Allow the chocolate to set completely.",
+        "ingredientRef": [
+          "zartbitterkuvertuere",
+          "kokosfett"
+        ]
       }
     ]
   }
