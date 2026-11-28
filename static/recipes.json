@@ -1,21 +1,19 @@
 [
-  {
+   {
     "title": "Gingerbread Cookies",
-    "description": "Classic gingerbread cookies made with honey, nuts and aromatic gingerbread spice. Makes approximately 16 servings.",
-    "sourceUrls": [
-      "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260"
-    ],
+    "description": "Traditional German gingerbread cookies made with honey, ground nuts and aromatic gingerbread spices. Decorated with homemade royal icing.",
+    "sourceUrls": "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260",
     "ingredients": [
       {
         "name": "Flour",
-        "unit": "kg",
+        "unit": "g",
         "id": "flour",
-        "amount": 1
+        "amount": 1000
       },
       {
         "name": "Baking powder",
         "unit": "packets",
-        "id": "baking_powder",
+        "id": "baking-powder",
         "amount": 2
       },
       {
@@ -33,7 +31,7 @@
       {
         "name": "Ground hazelnuts",
         "unit": "g",
-        "id": "hazelnuts",
+        "id": "ground-hazelnuts",
         "amount": 200
       },
       {
@@ -45,7 +43,7 @@
       {
         "name": "Gingerbread spice",
         "unit": "tsp",
-        "id": "gingerbread_spice",
+        "id": "gingerbread-spice",
         "amount": 5
       },
       {
@@ -53,50 +51,82 @@
         "unit": "g",
         "id": "butter",
         "amount": 200
+      },
+      {
+        "name": "Egg whites",
+        "unit": "pieces",
+        "id": "egg-whites",
+        "amount": 2
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "powdered-sugar",
+        "amount": 250
       }
     ],
     "steps": [
       {
         "title": "Prepare the honey mixture",
-        "text": "Gently warm the honey in a bowl until it becomes liquid. Add the sugar, butter, eggs and gingerbread spice, and stir well. Warm the mixture while stirring constantly until the sugar has dissolved. Do not let it boil. Then leave it to cool.",
+        "text": "Gently warm the honey in a saucepan until it becomes liquid. Add the sugar, butter and gingerbread spice. Stir well and heat gently until the sugar has dissolved. Do not let the mixture boil. Remove from the heat and allow it to cool completely.",
         "ingredientRef": [
           "honey",
           "sugar",
           "butter",
-          "eggs",
-          "gingerbread_spice"
+          "gingerbread-spice"
         ]
       },
       {
-        "title": "Make the dough",
-        "text": "Mix the flour and baking powder. Knead half of the flour-and-baking-powder mixture into the cooled honey mixture until smooth. Stir in the ground hazelnuts. Then add the remaining flour mixture and knead everything thoroughly.",
+        "title": "Prepare the dough",
+        "text": "Mix the flour with the baking powder. Add half of the flour mixture and the eggs to the cooled honey mixture. Knead until a smooth dough begins to form. Mix in the ground hazelnuts, then add the remaining flour mixture and knead everything thoroughly.",
         "ingredientRef": [
           "flour",
-          "baking_powder",
+          "baking-powder",
+          "eggs",
           "honey",
           "sugar",
           "butter",
-          "eggs",
-          "gingerbread_spice",
-          "hazelnuts"
+          "gingerbread-spice",
+          "ground-hazelnuts"
         ]
       },
       {
         "title": "Chill the dough",
-        "text": "Shape the dough into a ball, wrap it in plastic wrap and refrigerate for about 45 minutes.",
+        "text": "Shape the dough into a ball, wrap it in cling film and refrigerate for approximately 45 minutes.",
         "ingredientRef": []
       },
       {
-        "title": "Cut out the cookies",
-        "text": "Roll the dough out on a floured work surface to a thickness of about 3–5 mm. Cut out cookies using any shapes you like and place them on a greased baking sheet.",
+        "title": "Roll out and cut the cookies",
+        "text": "Roll out the dough on a lightly floured surface to a thickness of approximately 3–5 mm. Cut out cookies using your favorite cookie cutters. Place them on a greased baking tray.",
         "ingredientRef": [
           "flour"
         ]
       },
       {
         "title": "Bake the gingerbread cookies",
-        "text": "Preheat the oven to 160°C (320°F) conventional heat. Bake the cookies for about 12–18 minutes, until golden brown.",
+        "text": "Preheat the oven to 160 °C (320 °F) conventional heat. Bake the cookies for approximately 12–18 minutes, until golden brown.",
         "ingredientRef": []
+      },
+      {
+        "title": "Let the cookies cool",
+        "text": "Remove the cookies from the oven and allow them to cool completely before decorating.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the royal icing",
+        "text": "Beat the egg whites until stiff. Gradually add the powdered sugar and continue beating until the icing is thick, glossy and holds its shape.",
+        "ingredientRef": [
+          "egg-whites",
+          "powdered-sugar"
+        ]
+      },
+      {
+        "title": "Decorate the gingerbread cookies",
+        "text": "Transfer the royal icing to a piping bag and decorate the cooled gingerbread cookies as desired. Allow the icing to dry completely before storing the cookies in an airtight container.",
+        "ingredientRef": [
+          "egg-whites",
+          "powdered-sugar"
+        ]
       }
     ]
   },
