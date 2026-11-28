@@ -928,5 +928,121 @@
         ]
       }
     ]
+  },
+
+     {
+    "title": "Sacher Chocolate Jam Cookies",
+    "description": "Chocolate shortbread sandwich cookies filled with apricot jam. The tops are dipped in dark chocolate and decorated with chocolate chips.",
+    "sourceUrls": "https://schonheitundnatur.com/2021/05/07/sacher-schokolade-platzchen/",
+        "imgUrls": "https://i.ibb.co/Kjbhf9Lx/sacher.png",
+    "ingredients": [
+      {
+        "name": "Wheat flour",
+        "unit": "g",
+        "id": "flour",
+        "amount": 200
+      },
+      {
+        "name": "Unsweetened cocoa powder",
+        "unit": "g",
+        "id": "cocoa",
+        "amount": 25
+      },
+      {
+        "name": "Cornstarch",
+        "unit": "g",
+        "id": "cornstarch",
+        "amount": 25
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "powdered-sugar",
+        "amount": 75
+      },
+      {
+        "name": "Baking powder",
+        "unit": "g",
+        "id": "baking-powder",
+        "amount": 5
+      },
+      {
+        "name": "Vanilla or vanilla extract",
+        "unit": "to taste"
+      },
+      {
+        "name": "Butter, cut into pieces",
+        "unit": "g",
+        "id": "butter",
+        "amount": 130
+      },
+      {
+        "name": "Egg yolks",
+        "unit": "egg yolks",
+        "id": "egg-yolks",
+        "amount": 2
+      },
+      {
+        "name": "Apricot jam",
+        "unit": "as needed"
+      },
+      {
+        "name": "Dark chocolate, melted",
+        "unit": "g",
+        "id": "dark-chocolate",
+        "amount": 100
+      },
+      {
+        "name": "Chocolate chips",
+        "unit": "as needed"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the dough",
+        "text": "Mix the wheat flour, cocoa powder, cornstarch, powdered sugar and baking powder in a bowl. Add the butter and begin kneading. Add the egg yolks and vanilla, then knead until a smooth dough forms.",
+        "ingredientRef": [
+          "flour",
+          "cocoa",
+          "cornstarch",
+          "powdered-sugar",
+          "baking-powder",
+          "butter",
+          "egg-yolks"
+        ]
+      },
+      {
+        "title": "Chill the dough",
+        "text": "Wrap the dough in cling film and refrigerate for approximately 1 hour.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "Lightly flour the work surface and roll out the chilled dough. Cut out cookies using a cookie cutter. Cut a small hole in the centre of half of the cookies. Place the cookies on a baking tray lined with baking paper, leaving a little space between them.",
+        "ingredientRef": [
+          "flour"
+        ]
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Preheat the oven to 180°C conventional heat (top and bottom heat). Bake the cookies for approximately 13–15 minutes. Remove from the oven and allow them to cool completely.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the chocolate topping",
+        "text": "Melt the dark chocolate gently until smooth. Dip the cookies with holes into the melted chocolate and decorate them with chocolate chips. Leave the chocolate to set completely.",
+        "ingredientRef": [
+          "dark-chocolate",
+          "chocolate chips"
+        ]
+      },
+      {
+        "title": "Fill and assemble the cookies",
+        "text": "Spread apricot jam onto the cookies without holes. Place the chocolate-coated cookies on top and press gently to assemble the sandwich cookies. Allow the jam filling to settle before serving.",
+        "ingredientRef": [
+          "apricot jam"
+        ]
+      }
+    ]
   }
 ]
