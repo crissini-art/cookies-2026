@@ -337,5 +337,110 @@
         ]
       }
     ]
+  },
+
+     {
+    "title": "Cinnamon Stars (Zimtsterne)",
+    "description": "Traditional German cinnamon star cookies made with ground almonds and topped with a sweet meringue glaze. The glaze is piped onto the cookies using a piping bag.",
+    "sourceUrls": "https://www.einfachbacken.de/rezepte/zimtsterne-klassisches-rezept",
+        "imgUrls": "https://i.ibb.co/B54qCSNL/zimtstern.png",
+    "ingredients": [
+      {
+        "name": "Ground almonds",
+        "unit": "g",
+        "id": "almonds",
+        "amount": 400
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "splits": [
+          {
+            "id": "sugar-dough",
+            "amount": 250
+          },
+          {
+            "id": "sugar-glaze",
+            "amount": 125
+          }
+        ]
+      },
+      {
+        "name": "Ground cinnamon",
+        "unit": "g",
+        "id": "cinnamon",
+        "amount": 3
+      },
+      {
+        "name": "Egg whites (size M)",
+        "unit": "egg whites",
+        "splits": [
+          {
+            "id": "egg-whites-dough",
+            "amount": 2
+          },
+          {
+            "id": "egg-white-glaze",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "name": "Amaretto",
+        "unit": "ml",
+        "id": "amaretto",
+        "amount": 30
+      },
+      {
+        "name": "Vanilla sugar",
+        "unit": "g",
+        "id": "vanilla-sugar",
+        "amount": 8
+      },
+      {
+        "name": "Wheat flour for dusting",
+        "unit": "as needed"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the dough",
+        "text": "Mix the ground almonds, powdered sugar and cinnamon in a bowl. Add the egg whites, Amaretto and vanilla sugar. Mix until a firm dough forms. Wrap the dough in cling film and refrigerate for 30 minutes.",
+        "ingredientRef": [
+          "almonds",
+          "sugar-dough",
+          "cinnamon",
+          "egg-whites-dough",
+          "amaretto",
+          "vanilla-sugar"
+        ]
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "Generously dust the work surface with wheat flour. Roll out the dough to approximately 5 mm thick. Cut out star shapes using a star-shaped cookie cutter and place them on a baking tray lined with baking paper. Preheat the convection oven to 120°C.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the meringue glaze",
+        "text": "Beat the egg white until foamy. Gradually add the powdered sugar while continuing to beat until the mixture is stiff, glossy and holds its shape.",
+        "ingredientRef": [
+          "egg-white-glaze",
+          "sugar-glaze"
+        ]
+      },
+      {
+        "title": "Pipe the glaze",
+        "text": "Transfer the meringue glaze into a piping bag. Pipe a layer of glaze onto each cinnamon star, covering the surface while leaving a small border around the edges. If necessary, gently spread the glaze with a small spatula or the back of a spoon to reach the points of the stars.",
+        "ingredientRef": [
+          "egg-white-glaze",
+          "sugar-glaze"
+        ]
+      },
+      {
+        "title": "Bake and cool",
+        "text": "Bake the cinnamon stars in the preheated convection oven at 120°C for approximately 25 minutes. The cookies should dry rather than brown, and the glaze should remain white. Allow them to cool completely before storing in an airtight cookie tin.",
+        "ingredientRef": []
+      }
+    ]
   }
 ]
