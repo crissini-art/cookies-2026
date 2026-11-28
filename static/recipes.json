@@ -1,0 +1,214 @@
+[
+  {
+    "title": "Kaffeebohnen Plätzchen",
+    "description": "Kleine Kaffeeplätzchen in Form von Kaffeebohnen, mit einer zarten Schicht dunkler Schokolade überzogen.",
+    "sourceUrls": "https://lecker-macht-suechtig.de/2023/11/19/kaffeebohnen-plaetzchen/",
+    "ingredients": [
+      {
+        "name": "Mehl",
+        "unit": "g",
+        "id": "mehl",
+        "amount": 300
+      },
+      {
+        "name": "Backkakao",
+        "unit": "g",
+        "id": "backkakao",
+        "amount": 30
+      },
+      {
+        "name": "Puderzucker",
+        "unit": "g",
+        "id": "puderzucker",
+        "amount": 150
+      },
+      {
+        "name": "Butter",
+        "unit": "g",
+        "id": "butter",
+        "amount": 150
+      },
+      {
+        "name": "Eigelb",
+        "unit": "Stück",
+        "id": "eigelb",
+        "amount": 3
+      },
+      {
+        "name": "Instant-Kaffeepulver",
+        "unit": "TL",
+        "id": "kaffeepulver",
+        "amount": 2
+      },
+      {
+        "name": "Zucker",
+        "unit": "EL",
+        "id": "zucker",
+        "amount": 1
+      },
+      {
+        "name": "Heißes Wasser",
+        "unit": "ml",
+        "id": "wasser",
+        "amount": 40
+      },
+      {
+        "name": "Dunkle Kuchenglasur",
+        "unit": "Becher",
+        "id": "kuchenglasur",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      {
+        "title": "Trockene Zutaten vermischen",
+        "text": "Mehl, Backkakao und Puderzucker in einer Schüssel miteinander vermischen.",
+        "ingredientRef": [
+          "mehl",
+          "backkakao",
+          "puderzucker"
+        ]
+      },
+      {
+        "title": "Kaffee auflösen und Teig kneten",
+        "text": "Instant-Kaffeepulver und Zucker in heißem Wasser auflösen. Butter, Eigelb und den aufgelösten Kaffee zur Mehlmischung geben und mit den Knethaken der Rührmaschine zu einem glatten Teig verarbeiten.",
+        "ingredientRef": [
+          "kaffeepulver",
+          "zucker",
+          "wasser",
+          "butter",
+          "eigelb",
+          "mehl",
+          "backkakao",
+          "puderzucker"
+        ]
+      },
+      {
+        "title": "Teig kühlen",
+        "text": "Den Teig in Klarsichtfolie wickeln und für 1 Stunde im Kühlschrank ruhen lassen.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Kaffeebohnen formen",
+        "text": "Den Teig in Portionen von jeweils etwa 7 g teilen. Die Portionen zuerst zu kleinen Kugeln rollen, anschließend oval formen und mit einem Zahnstocher in der Mitte eindrücken, sodass die typische Kaffeebohnenform entsteht.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Plätzchen backen",
+        "text": "Die Kaffeebohnen auf ein mit Backpapier ausgelegtes Backblech legen und bei 160 °C Umluft etwa 12 Minuten backen.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Plätzchen auskühlen lassen",
+        "text": "Die gebackenen Plätzchen auf einem Kuchengitter vollständig auskühlen lassen.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Mit Schokolade überziehen",
+        "text": "Die dunkle Kuchenglasur erwärmen. Die Kaffeebohnen-Plätzchen jeweils bis zur Hälfte in die Glasur eintauchen und die Schokolade fest werden lassen.",
+        "ingredientRef": [
+          "kuchenglasur"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Lebkuchenplätzchen",
+    "description": "Klassische Lebkuchenplätzchen mit Honig, Nüssen und aromatischem Lebkuchengewürz. Ergibt ca. 16 Portionen.",
+    "sourceUrls": "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260",
+    "ingredients": [
+      {
+        "name": "Mehl",
+        "unit": "kg",
+        "id": "mehl",
+        "amount": 1
+      },
+      {
+        "name": "Backpulver",
+        "unit": "Päckchen",
+        "id": "backpulver",
+        "amount": 2
+      },
+      {
+        "name": "Zucker",
+        "unit": "g",
+        "id": "zucker",
+        "amount": 400
+      },
+      {
+        "name": "Honig",
+        "unit": "g",
+        "id": "honig",
+        "amount": 500
+      },
+      {
+        "name": "Gemahlene Haselnüsse",
+        "unit": "g",
+        "id": "haselnuesse",
+        "amount": 200
+      },
+      {
+        "name": "Eier",
+        "unit": "Stück",
+        "id": "eier",
+        "amount": 2
+      },
+      {
+        "name": "Lebkuchengewürz",
+        "unit": "TL",
+        "id": "lebkuchengewuerz",
+        "amount": 5
+      },
+      {
+        "name": "Butter",
+        "unit": "g",
+        "id": "butter",
+        "amount": 200
+      }
+    ],
+    "steps": [
+      {
+        "title": "Honigmasse vorbereiten",
+        "text": "Den Honig in einer Schüssel vorsichtig erwärmen, bis er flüssig ist. Zucker, Butter, Eier und Lebkuchengewürz hinzufügen und gut durchrühren. Die Masse unter ständigem Rühren erwärmen, bis sich der Zucker aufgelöst hat. Nicht kochen lassen. Anschließend auskühlen lassen.",
+        "ingredientRef": [
+          "honig",
+          "zucker",
+          "butter",
+          "eier",
+          "lebkuchengewuerz"
+        ]
+      },
+      {
+        "title": "Teig zubereiten",
+        "text": "Mehl und Backpulver vermischen. Die Hälfte der Mehl-Backpulver-Mischung mit der ausgekühlten Honigmasse zu einem glatten Teig kneten. Die gemahlenen Haselnüsse untermischen. Danach die restliche Mehl-Backpulver-Mischung hinzufügen und alles gründlich durchkneten.",
+        "ingredientRef": [
+          "mehl",
+          "backpulver",
+          "honig",
+          "zucker",
+          "butter",
+          "eier",
+          "lebkuchengewuerz",
+          "haselnuesse"
+        ]
+      },
+      {
+        "title": "Teig kühlen",
+        "text": "Den Teig zu einer Kugel formen, in Frischhaltefolie wickeln und etwa 45 Minuten im Kühlschrank ruhen lassen.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Plätzchen ausstechen",
+        "text": "Den Teig auf einer bemehlten Arbeitsfläche etwa 3–5 mm dick ausrollen. Beliebige Plätzchenformen ausstechen und auf ein gefettetes Backblech legen.",
+        "ingredientRef": [
+          "mehl"
+        ]
+      },
+      {
+        "title": "Lebkuchenplätzchen backen",
+        "text": "Das Backrohr auf 160 °C Ober- und Unterhitze vorheizen. Die Plätzchen etwa 12–18 Minuten goldbraun backen.",
+        "ingredientRef": []
+      }
+    ]
+  }
+]
