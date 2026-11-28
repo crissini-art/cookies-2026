@@ -3,6 +3,7 @@
     "title": "Gingerbread Cookies",
     "description": "Traditional German gingerbread cookies made with honey, ground nuts and aromatic gingerbread spices. Decorated with homemade royal icing.",
     "sourceUrls": "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260",
+      "imgUrls": "https://i.ibb.co/4ZTbzCY3/gingerbread.png",
     "ingredients": [
       {
         "name": "Flour",
@@ -135,6 +136,7 @@
     "title": "Baumkuchen Bites / Baumkuchen Corners / Baumkuchen Tips",
     "description": "Moist Baumkuchen bites made from multiple thin layers of batter, brushed with a thin layer of apricot jam and coated in dark chocolate. Perfect for a Christmas cookie platter.",
     "sourceUrls": "https://sallys-blog.de/rezepte/baumkuchen-ecken-konfekt-baumkuchenspitzen",
+       "imgUrls": "https://i.ibb.co/nsf6kHSv/baumkuchen.png",
     "ingredients": [
       {
         "name": "Egg whites",
