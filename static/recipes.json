@@ -442,5 +442,149 @@
         "ingredientRef": []
       }
     ]
+  },
+
+    {
+    "title": "Vegan Raspberry Pistachio Lemon Cookies",
+    "description": "Vegan lemon shortbread sandwich cookies shaped into delicate rings, filled with raspberry jam and decorated with lemon icing, chopped pistachios and freeze-dried raspberries.",
+    "sourceUrls": [
+      "https://www.kuechenmomente.de/pistazien-cranberry-kringel/",
+      "https://vegan-zu-tisch.de/vegane-zitronenplaetzchen/"
+    ],
+       "imgUrls": "https://i.ibb.co/Jw9jFd0N/raspberry.png",
+    "ingredients": [
+      {
+        "name": "Wheat flour (Type 405)",
+        "unit": "g",
+        "id": "flour",
+        "amount": 275
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "dough-sugar",
+        "amount": 80
+      },
+      {
+        "name": "Salt",
+        "unit": "pinch",
+        "id": "salt",
+        "amount": 1
+      },
+      {
+        "name": "Vegan butter, cold",
+        "unit": "g",
+        "id": "vegan-butter",
+        "amount": 160
+      },
+      {
+        "name": "Organic lemon zest",
+        "unit": "g",
+        "id": "lemon-zest",
+        "amount": 3
+      },
+      {
+        "name": "Fresh lemon juice",
+        "unit": "g",
+        "splits": [
+          {
+            "id": "dough-lemon-juice",
+            "amount": 10
+          },
+          {
+            "id": "icing-lemon-juice",
+            "amount": 30
+          }
+        ]
+      },
+      {
+        "name": "Raspberry jam",
+        "unit": "g",
+        "id": "raspberry-jam",
+        "amount": 100
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "icing-sugar",
+        "amount": 125
+      },
+      {
+        "name": "Pistachio kernels, chopped",
+        "unit": "g",
+        "id": "pistachios",
+        "amount": 20
+      },
+      {
+        "name": "Freeze-dried raspberries",
+        "unit": "g",
+        "id": "freeze-dried-raspberries",
+        "amount": 15
+      },
+      {
+        "name": "Wheat flour for dusting",
+        "unit": "as needed"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the lemon dough",
+        "text": "Mix the flour, powdered sugar and salt in a large bowl. Finely grate the zest of an organic lemon. Add 3 g of lemon zest, 10 g of lemon juice and the cold vegan butter cut into small pieces. Knead everything quickly until a smooth shortbread dough forms. Wrap the dough airtight and refrigerate for 1 hour.",
+        "ingredientRef": [
+          "flour",
+          "dough-sugar",
+          "salt",
+          "vegan-butter",
+          "lemon-zest",
+          "dough-lemon-juice"
+        ]
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "Line baking trays with baking paper and preheat the oven to 180°C conventional heat (top and bottom heat). Divide the chilled dough into three portions. Roll out one portion at a time on a lightly floured surface to approximately 5 mm thick, keeping the remaining dough refrigerated. Cut out circles approximately 5 cm in diameter. Cut a smaller circle approximately 2 cm in diameter from the centre of half of the cookies to create rings. Re-roll the dough scraps as needed.",
+        "ingredientRef": [
+          "flour"
+        ]
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Place the cookies on the prepared baking trays with a little space between them. Bake on the middle rack for approximately 10–12 minutes, until the edges are just beginning to turn golden. The cookies should remain mostly pale. Allow them to cool briefly on the tray, then transfer them carefully to a wire rack and cool completely.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the filling and decoration",
+        "text": "Stir the raspberry jam until smooth. If it is very firm, warm it gently to make it easier to spread. Crush the freeze-dried raspberries into small pieces, leaving some slightly larger flakes for decoration. Prepare the chopped pistachios.",
+        "ingredientRef": [
+          "raspberry-jam",
+          "freeze-dried-raspberries",
+          "pistachios"
+        ]
+      },
+      {
+        "title": "Make the lemon icing",
+        "text": "Mix the powdered sugar with approximately 30 g of lemon juice until a smooth, thick but spreadable icing forms. Add a little more lemon juice if needed, a few drops at a time.",
+        "ingredientRef": [
+          "icing-sugar",
+          "icing-lemon-juice"
+        ]
+      },
+      {
+        "title": "Assemble the cookie rings",
+        "text": "Spread a thin layer of raspberry jam onto each solid cookie base. Place a ring-shaped cookie on top and press gently to assemble the sandwich cookies. Avoid using too much jam, so it does not squeeze out around the edges.",
+        "ingredientRef": [
+          "raspberry-jam"
+        ]
+      },
+      {
+        "title": "Decorate the cookies",
+        "text": "Brush or carefully spread the lemon icing over the top of each cookie ring. While the icing is still wet, sprinkle with chopped pistachios and freeze-dried raspberry pieces. Leave the cookies to dry completely before storing them in an airtight container.",
+        "ingredientRef": [
+          "icing-sugar",
+          "icing-lemon-juice",
+          "pistachios",
+          "freeze-dried-raspberries"
+        ]
+      }
+    ]
   }
 ]
