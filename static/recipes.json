@@ -586,5 +586,128 @@
         ]
       }
     ]
+  },
+   
+  {
+    "title": "Filled Red Wine Chocolate Cookies",
+    "description": "Soft, aromatic chocolate and red wine cookies with warming spices, filled with jam and decorated with dark chocolate and ground nuts. They become even more delicious after resting for a few days.",
+    "sourceUrls": "https://www.backenmachtgluecklich.de/rezepte/gefuellte-rotwein-plaetzchen.html",
+    "ingredients": [
+      {
+        "name": "Wheat flour",
+        "unit": "g",
+        "id": "flour",
+        "amount": 500
+      },
+      {
+        "name": "Baking powder",
+        "unit": "g",
+        "id": "baking-powder",
+        "amount": 11.25
+      },
+      {
+        "name": "Large egg",
+        "unit": "egg",
+        "id": "egg",
+        "amount": 1
+      },
+      {
+        "name": "Cold butter, cut into small pieces",
+        "unit": "g",
+        "id": "butter",
+        "amount": 270
+      },
+      {
+        "name": "Sugar",
+        "unit": "g",
+        "id": "sugar",
+        "amount": 190
+      },
+      {
+        "name": "Unsweetened cocoa powder",
+        "unit": "g",
+        "id": "cocoa",
+        "amount": 18
+      },
+      {
+        "name": "Ground cinnamon or gingerbread spice",
+        "unit": "g",
+        "id": "cinnamon",
+        "amount": 5
+      },
+      {
+        "name": "Red wine",
+        "unit": "ml",
+        "id": "red-wine",
+        "amount": 90
+      },
+      {
+        "name": "Jam, such as apricot or berry",
+        "unit": "g",
+        "id": "jam",
+        "amount": 250
+      },
+      {
+        "name": "Ground almonds or hazelnuts",
+        "unit": "g",
+        "id": "ground-nuts",
+        "amount": 80
+      },
+      {
+        "name": "Dark chocolate couverture",
+        "unit": "g",
+        "id": "dark-chocolate",
+        "amount": 100
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the dough",
+        "text": "Combine the wheat flour, baking powder, egg, cold butter, sugar, cocoa powder, cinnamon and red wine in a large bowl. Knead until a smooth, uniform dough forms. If using a stand mixer, start with the dough hooks and briefly knead by hand at the end if necessary. Divide the dough into two portions, shape them into flat discs and wrap them tightly. Refrigerate for at least 30 minutes.",
+        "ingredientRef": [
+          "flour",
+          "baking-powder",
+          "egg",
+          "butter",
+          "sugar",
+          "cocoa",
+          "cinnamon",
+          "red-wine"
+        ]
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "Remove one portion of dough from the refrigerator and let it sit briefly at room temperature until it is easier to roll out. Preheat the oven to 170°C conventional heat (top and bottom heat). Line two baking trays with baking paper. Roll out the dough in portions, preferably between two sheets of baking paper or cling film. Cut out small circles or stars and place them on the prepared trays.",
+        "ingredientRef": [
+          "flour"
+        ]
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Bake the cookies for approximately 10 minutes. They should still feel quite soft when removed from the oven. Allow them to cool completely. Repeat with the remaining dough.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Fill the cookies",
+        "text": "Spread a small amount of jam in the centre of one cookie. Place a second cookie on top and press gently to sandwich them together. Continue until all cookies are filled.",
+        "ingredientRef": [
+          "jam"
+        ]
+      },
+      {
+        "title": "Decorate with chocolate and nuts",
+        "text": "Melt the dark chocolate couverture gently. Brush the edges of the filled cookies with the melted chocolate, then roll the chocolate-coated edges in the ground almonds or hazelnuts. Alternatively, brush only half of the top of each filled cookie with chocolate and sprinkle with the ground nuts.",
+        "ingredientRef": [
+          "dark-chocolate",
+          "ground-nuts"
+        ]
+      },
+      {
+        "title": "Allow the cookies to mature",
+        "text": "Leave the chocolate to set completely. Store the cookies in an airtight tin. They become softer and more aromatic after a few days as the flavours develop.",
+        "ingredientRef": []
+      }
+    ]
   }
+
 ]
