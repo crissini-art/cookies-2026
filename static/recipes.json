@@ -1,162 +1,70 @@
-[
-  {
-    "title": "Kaffeebohnen Plätzchen",
-    "description": "Kleine Kaffeeplätzchen in Form von Kaffeebohnen, mit einer zarten Schicht dunkler Schokolade überzogen.",
-    "sourceUrls": "https://lecker-macht-suechtig.de/2023/11/19/kaffeebohnen-plaetzchen/",
-    "ingredients": [
-      {
-        "name": "Mehl",
-        "unit": "g",
-        "id": "mehl",
-        "amount": 300
       },
       {
-        "name": "Backkakao",
-        "unit": "g",
-        "id": "backkakao",
-        "amount": 30
+        "title": "Bake the cookies",
+        "text": "Place the coffee beans on a baking sheet lined with parchment paper and bake at 160°C (320°F) convection for about 12 minutes.",
+        "ingredientRef": []
       },
       {
-        "name": "Puderzucker",
-        "unit": "g",
-        "id": "puderzucker",
-        "amount": 150
+        "title": "Let the cookies cool",
+        "text": "Allow the baked cookies to cool completely on a wire rack.",
+        "ingredientRef": []
       },
       {
-        "name": "Butter",
-        "unit": "g",
-        "id": "butter",
-        "amount": 150
-      },
-      {
-        "name": "Eigelb",
-        "unit": "Stück",
-        "id": "eigelb",
-        "amount": 3
-      },
-      {
-        "name": "Instant-Kaffeepulver",
-        "unit": "TL",
-        "id": "kaffeepulver",
-        "amount": 2
-      },
-      {
-        "name": "Zucker",
-        "unit": "EL",
-        "id": "zucker",
-        "amount": 1
-      },
-      {
-        "name": "Heißes Wasser",
-        "unit": "ml",
-        "id": "wasser",
-        "amount": 40
-      },
-      {
-        "name": "Dunkle Kuchenglasur",
-        "unit": "Becher",
-        "id": "kuchenglasur",
-        "amount": 1
-      }
-    ],
-    "steps": [
-      {
-        "title": "Trockene Zutaten vermischen",
-        "text": "Mehl, Backkakao und Puderzucker in einer Schüssel miteinander vermischen.",
+        "title": "Coat with chocolate",
+        "text": "Melt the dark chocolate coating. Dip each coffee-bean cookie halfway into the chocolate and let the coating set.",
         "ingredientRef": [
-          "mehl",
-          "backkakao",
-          "puderzucker"
-        ]
-      },
-      {
-        "title": "Kaffee auflösen und Teig kneten",
-        "text": "Instant-Kaffeepulver und Zucker in heißem Wasser auflösen. Butter, Eigelb und den aufgelösten Kaffee zur Mehlmischung geben und mit den Knethaken der Rührmaschine zu einem glatten Teig verarbeiten.",
-        "ingredientRef": [
-          "kaffeepulver",
-          "zucker",
-          "wasser",
-          "butter",
-          "eigelb",
-          "mehl",
-          "backkakao",
-          "puderzucker"
-        ]
-      },
-      {
-        "title": "Teig kühlen",
-        "text": "Den Teig in Klarsichtfolie wickeln und für 1 Stunde im Kühlschrank ruhen lassen.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Kaffeebohnen formen",
-        "text": "Den Teig in Portionen von jeweils etwa 7 g teilen. Die Portionen zuerst zu kleinen Kugeln rollen, anschließend oval formen und mit einem Zahnstocher in der Mitte eindrücken, sodass die typische Kaffeebohnenform entsteht.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Plätzchen backen",
-        "text": "Die Kaffeebohnen auf ein mit Backpapier ausgelegtes Backblech legen und bei 160 °C Umluft etwa 12 Minuten backen.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Plätzchen auskühlen lassen",
-        "text": "Die gebackenen Plätzchen auf einem Kuchengitter vollständig auskühlen lassen.",
-        "ingredientRef": []
-      },
-      {
-        "title": "Mit Schokolade überziehen",
-        "text": "Die dunkle Kuchenglasur erwärmen. Die Kaffeebohnen-Plätzchen jeweils bis zur Hälfte in die Glasur eintauchen und die Schokolade fest werden lassen.",
-        "ingredientRef": [
-          "kuchenglasur"
+          "chocolate_coating"
         ]
       }
     ]
   },
   {
-    "title": "Lebkuchenplätzchen",
-    "description": "Klassische Lebkuchenplätzchen mit Honig, Nüssen und aromatischem Lebkuchengewürz. Ergibt ca. 16 Portionen.",
-    "sourceUrls": "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260",
+    "title": "Gingerbread Cookies",
+    "description": "Classic gingerbread cookies made with honey, nuts and aromatic gingerbread spice. Makes approximately 16 servings.",
+    "sourceUrls": [
+      "https://www.gutekueche.at/lebkuchenplaetzchen-rezept-4260"
+    ],
     "ingredients": [
       {
-        "name": "Mehl",
+        "name": "Flour",
         "unit": "kg",
-        "id": "mehl",
+        "id": "flour",
         "amount": 1
       },
       {
-        "name": "Backpulver",
-        "unit": "Päckchen",
-        "id": "backpulver",
+        "name": "Baking powder",
+        "unit": "packets",
+        "id": "baking_powder",
         "amount": 2
       },
       {
-        "name": "Zucker",
+        "name": "Sugar",
         "unit": "g",
-        "id": "zucker",
+        "id": "sugar",
         "amount": 400
       },
       {
-        "name": "Honig",
+        "name": "Honey",
         "unit": "g",
-        "id": "honig",
+        "id": "honey",
         "amount": 500
       },
       {
-        "name": "Gemahlene Haselnüsse",
+        "name": "Ground hazelnuts",
         "unit": "g",
-        "id": "haselnuesse",
+        "id": "hazelnuts",
         "amount": 200
       },
       {
-        "name": "Eier",
-        "unit": "Stück",
-        "id": "eier",
+        "name": "Eggs",
+        "unit": "pieces",
+        "id": "eggs",
         "amount": 2
       },
       {
-        "name": "Lebkuchengewürz",
-        "unit": "TL",
-        "id": "lebkuchengewuerz",
+        "name": "Gingerbread spice",
+        "unit": "tsp",
+        "id": "gingerbread_spice",
         "amount": 5
       },
       {
@@ -168,45 +76,45 @@
     ],
     "steps": [
       {
-        "title": "Honigmasse vorbereiten",
-        "text": "Den Honig in einer Schüssel vorsichtig erwärmen, bis er flüssig ist. Zucker, Butter, Eier und Lebkuchengewürz hinzufügen und gut durchrühren. Die Masse unter ständigem Rühren erwärmen, bis sich der Zucker aufgelöst hat. Nicht kochen lassen. Anschließend auskühlen lassen.",
+        "title": "Prepare the honey mixture",
+        "text": "Gently warm the honey in a bowl until it becomes liquid. Add the sugar, butter, eggs and gingerbread spice, and stir well. Warm the mixture while stirring constantly until the sugar has dissolved. Do not let it boil. Then leave it to cool.",
         "ingredientRef": [
-          "honig",
-          "zucker",
+          "honey",
+          "sugar",
           "butter",
-          "eier",
-          "lebkuchengewuerz"
+          "eggs",
+          "gingerbread_spice"
         ]
       },
       {
-        "title": "Teig zubereiten",
-        "text": "Mehl und Backpulver vermischen. Die Hälfte der Mehl-Backpulver-Mischung mit der ausgekühlten Honigmasse zu einem glatten Teig kneten. Die gemahlenen Haselnüsse untermischen. Danach die restliche Mehl-Backpulver-Mischung hinzufügen und alles gründlich durchkneten.",
+        "title": "Make the dough",
+        "text": "Mix the flour and baking powder. Knead half of the flour-and-baking-powder mixture into the cooled honey mixture until smooth. Stir in the ground hazelnuts. Then add the remaining flour mixture and knead everything thoroughly.",
         "ingredientRef": [
-          "mehl",
-          "backpulver",
-          "honig",
-          "zucker",
+          "flour",
+          "baking_powder",
+          "honey",
+          "sugar",
           "butter",
-          "eier",
-          "lebkuchengewuerz",
-          "haselnuesse"
+          "eggs",
+          "gingerbread_spice",
+          "hazelnuts"
         ]
       },
       {
-        "title": "Teig kühlen",
-        "text": "Den Teig zu einer Kugel formen, in Frischhaltefolie wickeln und etwa 45 Minuten im Kühlschrank ruhen lassen.",
+        "title": "Chill the dough",
+        "text": "Shape the dough into a ball, wrap it in plastic wrap and refrigerate for about 45 minutes.",
         "ingredientRef": []
       },
       {
-        "title": "Plätzchen ausstechen",
-        "text": "Den Teig auf einer bemehlten Arbeitsfläche etwa 3–5 mm dick ausrollen. Beliebige Plätzchenformen ausstechen und auf ein gefettetes Backblech legen.",
+        "title": "Cut out the cookies",
+        "text": "Roll the dough out on a floured work surface to a thickness of about 3–5 mm. Cut out cookies using any shapes you like and place them on a greased baking sheet.",
         "ingredientRef": [
-          "mehl"
+          "flour"
         ]
       },
       {
-        "title": "Lebkuchenplätzchen backen",
-        "text": "Das Backrohr auf 160 °C Ober- und Unterhitze vorheizen. Die Plätzchen etwa 12–18 Minuten goldbraun backen.",
+        "title": "Bake the gingerbread cookies",
+        "text": "Preheat the oven to 160°C (320°F) conventional heat. Bake the cookies for about 12–18 minutes, until golden brown.",
         "ingredientRef": []
       }
     ]
