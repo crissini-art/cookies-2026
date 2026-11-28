@@ -1315,5 +1315,154 @@
       "ingredientRef": []
     }
   ]
+},
+
+   {
+"title": "Classic German Spritz Cookies with Two Chocolate Toppings",
+"description": "Buttery, crumbly German spritz cookies dipped in milk chocolate with chopped hazelnuts or white chocolate with chopped pistachios. Makes approximately 2 baking trays.",
+"sourceUrls": "https://www.kleineskulinarium.de/2019/12/klassisches-spritzgebaeck-ohne-fleischwolf/",
+      "imgUrls": "https://i.ibb.co/mCpkzcLH/spritzgebaeck.png",
+"ingredients": [
+{
+"header": "Dough",
+"ingredients": [
+{
+"name": "Butter, softened",
+"unit": "g",
+"id": "butter",
+"amount": 200
+},
+{
+"name": "Powdered sugar",
+"unit": "g",
+"id": "powdered-sugar",
+"amount": 100
+},
+{
+"name": "Egg yolks (medium)",
+"unit": "pieces",
+"id": "egg-yolks",
+"amount": 3
+},
+{
+"name": "Wheat flour",
+"unit": "g",
+"id": "flour",
+"amount": 300
+},
+{
+"name": "Vanilla extract",
+"unit": "tsp",
+"id": "vanilla-extract",
+"amount": 1
+}
+]
+},
+{
+"header": "Milk Chocolate and Hazelnut Topping (Half the Cookies)",
+"ingredients": [
+{
+"name": "Milk chocolate",
+"unit": "g",
+"id": "milk-chocolate",
+"amount": 125
+},
+{
+"name": "Chopped hazelnuts",
+"unit": "g",
+"id": "chopped-hazelnuts",
+"amount": 50
+}
+]
+},
+{
+"header": "White Chocolate and Pistachio Topping (Half the Cookies)",
+"ingredients": [
+{
+"name": "White chocolate",
+"unit": "g",
+"id": "white-chocolate",
+"amount": 125
+},
+{
+"name": "Chopped pistachios",
+"unit": "g",
+"id": "chopped-pistachios",
+"amount": 50
+}
+]
+}
+],
+"steps": [
+{
+"title": "Cream the butter and sugar",
+"text": "Place the softened butter, powdered sugar and vanilla extract in a mixing bowl. Beat with a hand mixer or stand mixer for several minutes until light and fluffy.",
+"ingredientRef": [
+"butter",
+"powdered-sugar",
+"vanilla-extract"
+]
+},
+{
+"title": "Add the egg yolks",
+"text": "Add the egg yolks and beat for another 2 minutes until fully incorporated.",
+"ingredientRef": [
+"egg-yolks"
+]
+},
+{
+"title": "Mix in the flour",
+"text": "Add the wheat flour to the butter and egg mixture and mix until a smooth dough forms.",
+"ingredientRef": [
+"flour"
+]
+},
+{
+"title": "Prepare the oven and baking trays",
+"text": "Preheat the oven to 180°C (conventional top and bottom heat). Line two baking trays with baking paper.",
+"ingredientRef": []
+},
+{
+"title": "Prepare the piping bag",
+"text": "Transfer the dough into a piping bag fitted with an open star nozzle approximately 15 mm in diameter. Close the piping bag securely.",
+"ingredientRef": []
+},
+{
+"title": "Pipe the cookies",
+"text": "Pipe the dough onto the prepared baking trays in your desired shapes.",
+"ingredientRef": []
+},
+{
+"title": "Bake",
+"text": "Bake immediately on the middle rack for 11–13 minutes, until the cookies are lightly golden.",
+"ingredientRef": []
+},
+{
+"title": "Cool the cookies",
+"text": "Remove the cookies from the oven and let them cool on the baking trays for a few minutes. Transfer them to a wire rack and allow them to cool completely.",
+"ingredientRef": []
+},
+{
+"title": "Prepare the milk chocolate and hazelnut topping",
+"text": "Melt the milk chocolate in a heatproof bowl over a water bath. Dip half of the cooled cookies halfway into the melted chocolate. Place them on baking paper and sprinkle with the chopped hazelnuts.",
+"ingredientRef": [
+"milk-chocolate",
+"chopped-hazelnuts"
+]
+},
+{
+"title": "Prepare the white chocolate and pistachio topping",
+"text": "Melt the white chocolate in a separate heatproof bowl over a water bath. Dip the remaining half of the cooled cookies halfway into the melted chocolate. Place them on baking paper and sprinkle with the chopped pistachios.",
+"ingredientRef": [
+"white-chocolate",
+"chopped-pistachios"
+]
+},
+{
+"title": "Let the chocolate set",
+"text": "Allow both chocolate coatings to set completely. Store the cookies in an airtight cookie tin.",
+"ingredientRef": []
+}
+]
 }
 ]
