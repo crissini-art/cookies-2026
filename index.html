@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -49,10 +49,14 @@
   </style>
 </head>
 <body>
-  <main id="app"><p class="status">…</p></main>
+  <header>
+    <h1 id="page-title">My Recipes</h1>
+    <p id="page-subtitle">Your recipe collection</p>
+  </header>
+  <main id="app"><p class="status">Loading recipes …</p></main>
 
   <script>
-    // Lege deine Rezeptdaten in den Ordner static neben diese index.html.
+    // Place your recipe data in the static folder next to this index.html.
     const DATA_URL = "./static/recipes.json";
     const app = document.querySelector("#app");
     const pageTitle = document.querySelector("#page-title");
@@ -140,7 +144,7 @@
         }
       }
       if (groupOpen) html += "</ul></div>";
-      return html || '<p class="status">Keine Zutaten hinterlegt.</p>';
+      return html || '<p class="status">No ingredients have been added.</p>';
     }
     function ingredientPartsForRefs(ingredients, refs) {
       const used = [];
@@ -157,7 +161,7 @@
     function renderStep(stepItem, ingredients) {
       const step = stepItem.step || {};
       const used = ingredientPartsForRefs(ingredients, step.ingredientRef);
-      const chips = used.length ? `<div class="step-uses" aria-label="Zutaten für diesen Schritt">${used.map(({part,fallback}) =>
+      const chips = used.length ? `<div class="step-uses" aria-label="Ingredients for this step">${used.map(({part,fallback}) =>
         `<span class="ingredient-chip">${ingredientLabel(part, fallback)}</span>`).join("")}</div>` : "";
       const title = step.title ? `<div class="step-title">${escapeHTML(step.title)}</div>` : "";
       const keys = [...new Set(used.map(item => item.key))].join(" ");
@@ -190,12 +194,12 @@
       });
     }
     function renderOverview() {
-      pageTitle.textContent = "Meine Rezepte";
-      pageSubtitle.textContent = `${recipes.length} ${recipes.length === 1 ? "Rezept" : "Rezepte"}`;
+      pageTitle.textContent = "My Recipes";
+      pageSubtitle.textContent = `${recipes.length} ${recipes.length === 1 ? "recipe" : "recipes"}`;
       app.innerHTML = `
-        <div class="toolbar"><input id="search" type="search" placeholder="Rezept suchen …" aria-label="Rezept suchen"></div>
+        <div class="toolbar"><input id="search" type="search" placeholder="Recipe suchen …" aria-label="Recipe suchen"></div>
         <div class="grid" id="recipe-grid"></div>
-        <p class="status" id="empty" hidden>Keine passenden Rezepte gefunden.</p>`;
+        <p class="status" id="empty" hidden>Keine passenden Recipes gefunden.</p>`;
       const grid = document.querySelector("#recipe-grid");
       const empty = document.querySelector("#empty");
       function update(query = "") {
@@ -205,7 +209,7 @@
           const image = getImage(recipe);
           return `<a class="recipe-card" href="?recipe=${index}">
             ${image ? `<img src="${escapeHTML(image)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'no-image',textContent:'🍲'}))">` : '<div class="no-image">🍲</div>'}
-            <h2>${escapeHTML(recipe.title || "Rezept ohne Titel")}</h2>
+            <h2>${escapeHTML(recipe.title || "Recipe ohne Titel")}</h2>
           </a>`;
         }).join("");
         empty.hidden = filtered.length !== 0;
@@ -215,22 +219,22 @@
     }
     function renderDetail(index) {
       const recipe = recipes[index];
-      if (!recipe) { app.innerHTML = '<p class="error">Dieses Rezept wurde nicht gefunden. <a href="./index.html">Zur Übersicht</a></p>'; return; }
-      pageTitle.textContent = recipe.title || "Rezept";
-      pageSubtitle.textContent = "Rezeptdetails";
+      if (!recipe) { app.innerHTML = '<p class="error">Dieses Recipe wurde nicht gefunden. <a href="./index.html">Back to overview</a></p>'; return; }
+      pageTitle.textContent = recipe.title || "Recipe";
+      pageSubtitle.textContent = "Recipe details";
       const ingredients = flattenIngredients(recipe.ingredients);
       const steps = flattenSteps(recipe.steps);
       const image = getImage(recipe);
       const sources = getSources(recipe);
       app.innerHTML = `<article class="detail">
-        <a class="back" href="./index.html">← Alle Rezepte</a>
+        <a class="back" href="./index.html">← Alle Recipes</a>
         ${image ? `<img class="hero" src="${escapeHTML(image)}" alt="${escapeHTML(recipe.title || "")}">` : ""}
-        <h1>${escapeHTML(recipe.title || "Rezept ohne Titel")}</h1>
+        <h1>${escapeHTML(recipe.title || "Recipe ohne Titel")}</h1>
         ${recipe.description ? `<p class="description">${escapeHTML(recipe.description)}</p>` : ""}
-        ${sources.length ? `<div class="sources">${sources.map((url,i) => `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">Quelle${sources.length > 1 ? " " + (i+1) : ""} ↗</a>`).join("")}</div>` : ""}
+        ${sources.length ? `<div class="sources">${sources.map((url,i) => `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">Source${sources.length > 1 ? " " + (i+1) : ""} ↗</a>`).join("")}</div>` : ""}
         <div class="detail-layout">
-          <section><h2 class="section-title">Zutaten</h2><div id="ingredients">${buildIngredientHTML(ingredients)}</div></section>
-          <section><h2 class="section-title">Zubereitung</h2><div id="steps">${renderStepHTML(steps, ingredients)}</div></section>
+          <section><h2 class="section-title">Ingredients</h2><div id="ingredients">${buildIngredientHTML(ingredients)}</div></section>
+          <section><h2 class="section-title">Instructions</h2><div id="steps">${renderStepHTML(steps, ingredients)}</div></section>
         </div>
       </article>`;
       attachHighlighting();
@@ -238,15 +242,15 @@
     async function init() {
       try {
         const response = await fetch(DATA_URL);
-        if (!response.ok) throw new Error(`recipes.json konnte nicht geladen werden (HTTP ${response.status}).`);
+        if (!response.ok) throw new Error(`Could not load recipes.json (HTTP ${response.status}).`);
         const data = await response.json();
-        if (!Array.isArray(data)) throw new Error("Die JSON-Datei muss ein Array aus Rezepten enthalten.");
+        if (!Array.isArray(data)) throw new Error("Die JSON-Datei muss ein Array aus Recipesn enthalten.");
         recipes = data;
         const params = new URLSearchParams(location.search);
         if (params.has("recipe")) renderDetail(Number(params.get("recipe")));
         else renderOverview();
       } catch (error) {
-        app.innerHTML = `<div class="error"><strong>Rezepte konnten nicht geladen werden.</strong><p>${escapeHTML(error.message)}</p><p>Lege <code>recipes.json</code> im Ordner <code>static</code> neben die index.html und starte die App über einen lokalen Webserver.</p></div>`;
+        app.innerHTML = `<div class="error"><strong>Recipes could not be loaded.</strong><p>${escapeHTML(error.message)}</p><p>Place <code>recipes.json</code> in the folder <code>static</code> next to index.html and run the app using a local web server.</p></div>`;
       }
     }
     init();
