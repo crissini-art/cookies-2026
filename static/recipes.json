@@ -825,5 +825,108 @@
         "ingredientRef": []
       }
     ]
+  },
+
+     {
+    "title": "Vegan Pistachio Christmas Trees",
+    "description": "Vegan pistachio shortbread cookies shaped like Christmas trees, decorated with a zigzag pattern of lemon icing resembling Christmas tree garlands and sprinkled with chopped pistachios.",
+    "sourceUrls": "https://www.nachhaltig-verstoert.de/rezepte/backen/pistazienherzen",
+        "imgUrls": "https://i.ibb.co/VcZF2ZPT/tree.png",
+    "ingredients": [
+      {
+        "name": "Vegan butter or vegan margarine, at room temperature",
+        "unit": "g",
+        "id": "vegan-butter",
+        "amount": 250
+      },
+      {
+        "name": "Wheat flour",
+        "unit": "g",
+        "id": "flour",
+        "amount": 250
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "splits": [
+          {
+            "id": "dough-sugar",
+            "amount": 140
+          },
+          {
+            "id": "icing-sugar",
+            "amount": 200
+          }
+        ]
+      },
+      {
+        "name": "Ground pistachios",
+        "unit": "g",
+        "id": "ground-pistachios",
+        "amount": 150
+      },
+      {
+        "name": "Lemon juice",
+        "unit": "ml",
+        "id": "lemon-juice",
+        "amount": 90
+      },
+      {
+        "name": "Chopped pistachios",
+        "unit": "g",
+        "id": "chopped-pistachios",
+        "amount": 30
+      },
+      {
+        "name": "Wheat flour for rolling and cutting",
+        "unit": "as needed"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the dough",
+        "text": "Combine the vegan butter or margarine, wheat flour, powdered sugar and ground pistachios in a mixing bowl. Knead with the dough hook of a stand mixer or hand mixer until a uniform dough forms. If necessary, finish kneading by hand and shape the dough into a ball.",
+        "ingredientRef": [
+          "vegan-butter",
+          "flour",
+          "dough-sugar",
+          "ground-pistachios"
+        ]
+      },
+      {
+        "title": "Chill the dough",
+        "text": "Refrigerate the dough for 30 minutes.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Roll out and cut the cookies",
+        "text": "After chilling, preheat the oven to 180°C conventional heat (top and bottom heat). Lightly flour the work surface. Remove the dough from the refrigerator and roll it out to approximately 3 mm thick. Cut out Christmas tree shapes using a cookie cutter approximately 5 cm in size. Place the cookies on a greased or baking-paper-lined baking tray.",
+        "ingredientRef": [
+          "flour"
+        ]
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Bake the cookies in the preheated oven for approximately 6 minutes, removing them when the edges begin to turn golden brown. Carefully remove the cookies from the tray and allow them to cool completely.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Prepare the lemon icing",
+        "text": "Sift the powdered sugar into a bowl. Add the lemon juice and stir until a smooth icing forms.",
+        "ingredientRef": [
+          "icing-sugar",
+          "lemon-juice"
+        ]
+      },
+      {
+        "title": "Decorate the Christmas trees",
+        "text": "Transfer the lemon icing into a piping bag with a small opening. Pipe a zigzag pattern across each Christmas tree cookie, resembling garlands on a Christmas tree. While the icing is still wet, sprinkle with chopped pistachios. Allow the icing to dry completely before storing the cookies.",
+        "ingredientRef": [
+          "icing-sugar",
+          "lemon-juice",
+          "chopped-pistachios"
+        ]
+      }
+    ]
   }
 ]
