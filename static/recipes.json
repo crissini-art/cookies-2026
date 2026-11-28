@@ -100,9 +100,10 @@
       }
     ]
   },
-  {
+  
+    {
     "title": "Baumkuchen Bites / Baumkuchen Corners / Baumkuchen Tips",
-    "description": "Moist Baumkuchen bites made from multiple thin layers of batter, brushed with orange juice and coated in dark chocolate. Perfect for a Christmas cookie platter.",
+    "description": "Moist Baumkuchen bites made from multiple thin layers of batter, brushed with a thin layer of apricot jam and coated in dark chocolate. Perfect for a Christmas cookie platter.",
     "sourceUrls": "https://sallys-blog.de/rezepte/baumkuchen-ecken-konfekt-baumkuchenspitzen",
     "ingredients": [
       {
@@ -158,16 +159,14 @@
       {
         "name": "Orange juice",
         "unit": "g",
-        "splits": [
-          {
-            "id": "orangensaft-teig",
-            "amount": 50
-          },
-          {
-            "id": "orangensaft-traenken",
-            "amount": 150
-          }
-        ]
+        "id": "orangensaft-teig",
+        "amount": 50
+      },
+      {
+        "name": "Orange zest",
+        "unit": "orange",
+        "id": "orangenschale",
+        "amount": 1
       },
       {
         "name": "Flour",
@@ -186,6 +185,12 @@
         "unit": "tsp",
         "id": "backpulver",
         "amount": 3
+      },
+      {
+        "name": "Apricot jam",
+        "unit": "g",
+        "id": "aprikosenmarmelade",
+        "amount": 20
       },
       {
         "name": "Dark chocolate couverture",
@@ -217,14 +222,15 @@
       },
       {
         "title": "Prepare the butter mixture",
-        "text": "In a separate bowl, cream the softened butter with the remaining sugar and vanilla extract for 3–4 minutes. Gradually add the eggs, egg yolks and orange juice, mixing well.",
+        "text": "In a separate bowl, cream the softened butter with the remaining sugar and vanilla extract for 3–4 minutes. Gradually add the eggs, egg yolks and orange juice, mixing well. Stir in the freshly grated orange zest.",
         "ingredientRef": [
           "butter",
           "zucker-buttermasse",
           "vanilleextrakt",
           "eier",
           "eigelb",
-          "orangensaft-teig"
+          "orangensaft-teig",
+          "orangenschale"
         ]
       },
       {
@@ -242,7 +248,8 @@
           "vanilleextrakt",
           "eier",
           "eigelb",
-          "orangensaft-teig"
+          "orangensaft-teig",
+          "orangenschale"
         ]
       },
       {
@@ -260,7 +267,8 @@
           "vanilleextrakt",
           "eier",
           "eigelb",
-          "orangensaft-teig"
+          "orangensaft-teig",
+          "orangenschale"
         ]
       },
       {
@@ -269,10 +277,10 @@
         "ingredientRef": []
       },
       {
-        "title": "Brush with orange juice",
-        "text": "Brush the cooled Baumkuchen with the orange juice on both sides.",
+        "title": "Brush with apricot jam",
+        "text": "Warm the apricot jam slightly until it is easy to spread. Brush a thin layer over the cooled Baumkuchen.",
         "ingredientRef": [
-          "orangensaft-traenken"
+          "aprikosenmarmelade"
         ]
       },
       {
