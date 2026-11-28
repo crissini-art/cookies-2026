@@ -1,3 +1,99 @@
+[
+  {
+    "title": "Coffee Bean Cookies",
+    "description": "Small coffee-flavored cookies shaped like coffee beans, coated with a delicate layer of dark chocolate.",
+    "sourceUrls": [
+      "https://lecker-macht-suechtig.de/2023/11/19/kaffeebohnen-plaetzchen/"
+    ],
+    "ingredients": [
+      {
+        "name": "Flour",
+        "unit": "g",
+        "id": "flour",
+        "amount": 300
+      },
+      {
+        "name": "Unsweetened cocoa powder",
+        "unit": "g",
+        "id": "cocoa",
+        "amount": 30
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "powdered_sugar",
+        "amount": 150
+      },
+      {
+        "name": "Butter",
+        "unit": "g",
+        "id": "butter",
+        "amount": 150
+      },
+      {
+        "name": "Egg yolks",
+        "unit": "pieces",
+        "id": "egg_yolks",
+        "amount": 3
+      },
+      {
+        "name": "Instant coffee powder",
+        "unit": "tsp",
+        "id": "instant_coffee",
+        "amount": 2
+      },
+      {
+        "name": "Sugar",
+        "unit": "tbsp",
+        "id": "sugar",
+        "amount": 1
+      },
+      {
+        "name": "Hot water",
+        "unit": "ml",
+        "id": "water",
+        "amount": 40
+      },
+      {
+        "name": "Dark chocolate coating",
+        "unit": "cup",
+        "id": "chocolate_coating",
+        "amount": 1
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mix the dry ingredients",
+        "text": "Mix the flour, cocoa powder and powdered sugar together in a bowl.",
+        "ingredientRef": [
+          "flour",
+          "cocoa",
+          "powdered_sugar"
+        ]
+      },
+      {
+        "title": "Dissolve the coffee and knead the dough",
+        "text": "Dissolve the instant coffee powder and sugar in the hot water. Add the butter, egg yolks and dissolved coffee to the flour mixture. Using the dough hooks of a stand mixer, knead until a smooth dough forms.",
+        "ingredientRef": [
+          "instant_coffee",
+          "sugar",
+          "water",
+          "butter",
+          "egg_yolks",
+          "flour",
+          "cocoa",
+          "powdered_sugar"
+        ]
+      },
+      {
+        "title": "Chill the dough",
+        "text": "Wrap the dough in plastic wrap and refrigerate for 1 hour.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Shape the coffee beans",
+        "text": "Divide the dough into portions of about 7 g each. Roll each portion into a small ball, then shape it into an oval. Press a line down the middle with a toothpick to create the characteristic coffee-bean shape.",
+        "ingredientRef": []
       },
       {
         "title": "Bake the cookies",
