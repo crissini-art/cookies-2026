@@ -773,12 +773,6 @@
         "unit": "g",
         "id": "dark-chocolate-coating",
         "amount": 125
-      },
-      {
-        "name": "Vegan chocolate-covered coffee beans",
-        "unit": "pieces",
-        "id": "chocolate-coffee-beans",
-        "amount": 50
       }
     ],
     "steps": [
@@ -820,10 +814,9 @@
       },
       {
         "title": "Dip and decorate",
-        "text": "Dip each cooled coffee bean cookie halfway into the melted chocolate. Allow excess chocolate to drip off, then place the cookies on baking paper or a wire rack. If desired, place a vegan chocolate-covered coffee bean on the chocolate-coated half before the chocolate sets. Leave until completely firm.",
+        "text": "Dip each cooled coffee bean cookie halfway into the melted chocolate. Allow excess chocolate to drip off, then place the cookies on baking paper or a wire rack. Leave until completely firm.",
         "ingredientRef": [
-          "dark-chocolate-coating",
-          "chocolate-coffee-beans"
+          "dark-chocolate-coating"
         ]
       },
       {
