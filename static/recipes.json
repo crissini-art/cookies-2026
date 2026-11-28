@@ -592,6 +592,7 @@
     "title": "Filled Red Wine Chocolate Cookies",
     "description": "Soft, aromatic chocolate and red wine cookies with warming spices, filled with jam and decorated with dark chocolate and ground nuts. They become even more delicious after resting for a few days.",
     "sourceUrls": "https://www.backenmachtgluecklich.de/rezepte/gefuellte-rotwein-plaetzchen.html",
+     "imgUrls": "https://i.ibb.co/fdt5cc1n/redwine.png",
     "ingredients": [
       {
         "name": "Wheat flour",
@@ -708,6 +709,128 @@
         "ingredientRef": []
       }
     ]
-  }
+  },
 
+     {
+    "title": "Vegan Coffee Bean Cookies",
+    "description": "Delicate vegan mocha shortbread cookies shaped like coffee beans, with a characteristic groove in the centre and half-dipped in dark chocolate. Made with Pia backt's vegan mocha dough and shaped according to the coffee bean cookie recipe.",
+    "sourceUrls": [
+      "https://piabackt.de/mokka-kugeln-vegan/",
+      "https://lecker-macht-suechtig.de/2023/11/19/kaffeebohnen-plaetzchen/"
+    ],
+        "imgUrls": "https://i.ibb.co/GQVF1hxT/coffeebean.png",
+    "ingredients": [
+      {
+        "name": "Cold espresso",
+        "unit": "ml",
+        "id": "espresso",
+        "amount": 60
+      },
+      {
+        "name": "Powdered sugar",
+        "unit": "g",
+        "id": "powdered-sugar",
+        "amount": 50
+      },
+      {
+        "name": "Cornstarch",
+        "unit": "g",
+        "id": "cornstarch",
+        "amount": 150
+      },
+      {
+        "name": "Cold vegan margarine",
+        "unit": "g",
+        "id": "vegan-margarine",
+        "amount": 130
+      },
+      {
+        "name": "Wheat flour",
+        "unit": "g",
+        "id": "flour",
+        "amount": 60
+      },
+      {
+        "name": "Unsweetened cocoa powder",
+        "unit": "g",
+        "id": "cocoa",
+        "amount": 30
+      },
+      {
+        "name": "Ground cinnamon",
+        "unit": "g",
+        "id": "cinnamon",
+        "amount": 1.25
+      },
+      {
+        "name": "Vanilla extract",
+        "unit": "ml",
+        "id": "vanilla-extract",
+        "amount": 2.5
+      },
+      {
+        "name": "Vegan dark chocolate couverture or coating",
+        "unit": "g",
+        "id": "dark-chocolate-coating",
+        "amount": 125
+      },
+      {
+        "name": "Vegan chocolate-covered coffee beans",
+        "unit": "pieces",
+        "id": "chocolate-coffee-beans",
+        "amount": 50
+      }
+    ],
+    "steps": [
+      {
+        "title": "Prepare the mocha dough",
+        "text": "Add the cold espresso, powdered sugar, cornstarch, cold vegan margarine, flour, cocoa powder, cinnamon and vanilla extract to a bowl. Knead briefly until a smooth, firm shortbread dough forms.",
+        "ingredientRef": [
+          "espresso",
+          "powdered-sugar",
+          "cornstarch",
+          "vegan-margarine",
+          "flour",
+          "cocoa",
+          "cinnamon",
+          "vanilla-extract"
+        ]
+      },
+      {
+        "title": "Chill the dough",
+        "text": "Shape the dough into a flat disc and wrap it tightly in cling film. Refrigerate for 1–2 hours until firm enough to shape.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Shape the coffee bean cookies",
+        "text": "Preheat the convection oven to 160°C. Line baking trays with baking paper. Divide the dough into portions of approximately 7 g each. Roll each portion into a small ball, then shape it into a slightly elongated oval resembling a coffee bean. Use a toothpick or wooden skewer to press a lengthwise groove into the centre of each oval.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Bake the cookies",
+        "text": "Place the shaped cookies on the prepared baking trays, leaving a little space between them. Bake in the preheated convection oven at 160°C for approximately 12–13 minutes. The cookies should remain delicate and should not become too dark. Remove from the oven and allow them to cool completely on a wire rack.",
+        "ingredientRef": []
+      },
+      {
+        "title": "Melt the chocolate",
+        "text": "Chop the vegan dark chocolate couverture, if using couverture, and melt it gently over a water bath or in the microwave according to the package instructions. Stir until smooth.",
+        "ingredientRef": [
+          "dark-chocolate-coating"
+        ]
+      },
+      {
+        "title": "Dip and decorate",
+        "text": "Dip each cooled coffee bean cookie halfway into the melted chocolate. Allow excess chocolate to drip off, then place the cookies on baking paper or a wire rack. If desired, place a vegan chocolate-covered coffee bean on the chocolate-coated half before the chocolate sets. Leave until completely firm.",
+        "ingredientRef": [
+          "dark-chocolate-coating",
+          "chocolate-coffee-beans"
+        ]
+      },
+      {
+        "title": "Store the cookies",
+        "text": "Once the chocolate has fully set, store the cookies in an airtight cookie tin in a cool, dry place.",
+        "ingredientRef": []
+      }
+    ]
+  }
 ]
